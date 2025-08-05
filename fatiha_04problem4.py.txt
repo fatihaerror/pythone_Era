@@ -1,0 +1,5 @@
+name = "Fatiha salsabil"
+
+unique_lettes = list(set(name)) 
+unique_lettes.sort()
+print("Sorrted unique_lettes", unique_lettes)

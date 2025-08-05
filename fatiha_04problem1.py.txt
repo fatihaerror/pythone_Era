@@ -1,0 +1,11 @@
+name = "Fatiha Salsabil: "
+vowels = 0
+consonants =0
+for ch in name:
+    if ch in  "aeiouAEIOU":
+        vowels += 1
+    elif ch !="":
+        consonants += 1
+
+print("Number of vowels:", vowels)
+print("number of consonants: ", consonants)

@@ -1,0 +1,4 @@
+name = "Fatiha salsabil"
+
+reversed_name = name[::-1]
+print("Reversed name is: ", reversed_name)

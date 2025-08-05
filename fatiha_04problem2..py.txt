@@ -1,0 +1,4 @@
+name = "Fatiha Salsabil"
+
+for ch in name:
+    print (ch, "=",ord(ch))
